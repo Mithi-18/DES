@@ -1,0 +1,152 @@
+/* ===== DECENT PROFESSIONAL CSS ===== */
+
+/* ===== GOOGLE FONT ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f5f5; /* Decent light grey background */
+  color: #333; /* Dark grey text for readability */
+  line-height: 1.6;
+}
+
+/* ===== HEADINGS ===== */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  color: #faf8f8;
+}
+
+/* ===== PARAGRAPHS & TEXT ===== */
+p, li, span, a, label {
+  color: #333;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background: #ffffff; /* white background */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.nav-link {
+  color: #f7c94b !important; /* orange text */
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #ff9900 !important; /* darker orange on hover */
+  text-decoration: underline;
+}
+
+.navbar-brand {
+  color: #f7c94b !important; /* brand text orange */
+  font-weight: 600;
+}
+
+.navbar-brand:hover {
+  color: #f3f1ef !important; /* darker orange hover */
+}
+/* ===== CARDS ===== */
+.card {
+  transition: 0.3s;
+  border-radius: 10px;
+  background: #FFA94D;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+.card h4 {
+  color: #222;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+  border-radius: 6px;
+  background: #0c0603;
+  color: #FFA94D !important;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #000000; /* darker blue on hover */
+  box-shadow: 0 4px 12px rgba(39, 39, 39, 0.15);
+}
+
+/* ===== INPUTS & TEXTAREAS ===== */
+input, textarea {
+  border-radius: 5px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  background: #ffffff;
+  color: #333;
+  transition: 0.3s;
+}
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #eeda67;
+  box-shadow: 0 2px 8px rgba(0,123,255,0.2);
+  background: #f9f9f9;
+}
+
+/* ===== TABLES ===== */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  color: #333;
+}
+th, td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+th {
+  background: #f0f0f0;
+}
+
+/* ===== LINKS ===== */
+a {
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+  color: #007bff;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #ffffff;
+  padding: 20px;
+  text-align: center;
+  color: #555;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.1);
+}
+/* Hero Section */
+.hero-section {
+  background-color: #FFA94D; /* Light orange */
+  color: #333; /* Dark text for readability */
+  padding: 5rem 0;
+  text-align: center;
+  border-radius: 8px;
+}
+.hero-section .btn {
+  background-color: #faf9f8; /* deeper orange button */
+  color: #fff;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+.hero-section .btn:hover {
+  background-color: #1d0c01; /* darker orange on hover */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+
+
+/* ===== MEDIA QUERIES ===== */
+@media(max-width: 600px){
+  .card {
+    width: 90%;
+    margin: auto;
+  }
+}

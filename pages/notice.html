@@ -1,0 +1,32 @@
+<!-- Made by: moinul1229 -->
+<!DOCTYPE html>
+<html>
+<head>
+<title>Notice</title>
+</head>
+<body>
+
+<h2>Notice Board</h2>
+<ul id="list"></ul>
+
+<script>
+fetch('../data/notices.xml')
+.then(res=>res.text())
+.then(str=>{
+ let parser=new DOMParser();
+ let xml=parser.parseFromString(str,"text/xml");
+ let notices=xml.getElementsByTagName("notice");
+
+ let html="";
+ for(let i=0;i<notices.length;i++){
+  let t=notices[i].getElementsByTagName("title")[0].textContent;
+  let d=notices[i].getElementsByTagName("date")[0].textContent;
+  html+=`<li>${t} - ${d}</li>`;
+ }
+
+ document.getElementById("list").innerHTML=html;
+});
+</script>
+
+</body>
+</html>

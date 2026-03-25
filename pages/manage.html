@@ -1,0 +1,30 @@
+<!-- Made by: moinul1229 -->
+<!DOCTYPE html>
+<html>
+<head>
+<title>Manage</title>
+</head>
+<body>
+
+<h2>Manage Candidates</h2>
+<ul id="list"></ul>
+
+<script>
+let data=JSON.parse(localStorage.getItem("candidates"))||[];
+let html="";
+
+data.forEach((c,i)=>{
+ html+=`<li>${c.name} (${c.party}) <button onclick="del(${i})">Delete</button></li>`;
+});
+
+document.getElementById("list").innerHTML=html;
+
+function del(i){
+ data.splice(i,1);
+ localStorage.setItem("candidates",JSON.stringify(data));
+ location.reload();
+}
+</script>
+
+</body>
+</html>
